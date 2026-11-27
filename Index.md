@@ -94,6 +94,7 @@ All solved problems organized by pattern/category.
 - [Intersection of Two Arrays](./LeetCode/Easy/Intersection%20of%20Two%20Arrays) - *Easy*
 
 ## Stack & Queue
+- [Remove K Digits](./LeetCode/Medium/Remove%20K%20Digits) - *Medium*
 - [Min Stack](./LeetCode/Medium/Min%20Stack) - *Medium*
 - [Next Greater Element II](./LeetCode/Medium/Next%20Greater%20Element%20II) - *Medium*
 - [Remove All Adjacent Duplicates In String](./LeetCode/Easy/Remove%20All%20Adjacent%20Duplicates%20In%20String) - *Easy*
