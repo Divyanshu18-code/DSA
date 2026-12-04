@@ -94,6 +94,7 @@ All solved problems organized by pattern/category.
 - [Intersection of Two Arrays](./LeetCode/Easy/Intersection%20of%20Two%20Arrays) - *Easy*
 
 ## Stack & Queue
+- [Number of Recent Calls](./LeetCode/Easy/Number%20of%20Recent%20Calls) - *Easy*
 - [Asteroid Collision](./LeetCode/Medium/Asteroid%20Collision) - *Medium*
 - [Online Stock Span](./LeetCode/Medium/Online%20Stock%20Span) - *Medium*
 - [Make The String Great](./LeetCode/Easy/Make%20The%20String%20Great) - *Easy*
