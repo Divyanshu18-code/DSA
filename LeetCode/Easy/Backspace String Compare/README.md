@@ -5,11 +5,11 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
 | **Language** | cpp |
-| **Solved On** | October 1, 2026 |
+| **Solved On** | December 7, 2026 |
 | **Tags** | Two Pointers, String, Stack, Simulation |
 | **Link** | [View Problem](https://leetcode.com/problems/backspace-string-compare/) |
 | **Runtime** | 0 ms |
-| **Memory** | 8.6 MB |
+| **Memory** | 8.4 MB |
 
 ## Problem Description
 
@@ -18,7 +18,7 @@
 <p>Note that after backspacing an empty text, the text will continue empty.</p>
 
 <p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">C++</button></span></span><strong class="example">Example 1:</strong></p>
 
 <pre><strong>Input:</strong> s = "ab#c", t = "ad#c"
 <strong>Output:</strong> true
