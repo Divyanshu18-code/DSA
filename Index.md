@@ -111,6 +111,7 @@ All solved problems organized by pattern/category.
 - [Valid Parentheses](./LeetCode/Easy/Valid%20Parentheses) - *Easy*
 
 ## Linked List
+- [Swap Nodes in Pairs](./LeetCode/Medium/Swap%20Nodes%20in%20Pairs) - *Medium*
 - [Reorder List](./LeetCode/Medium/Reorder%20List) - *Medium*
 - [Delete Node in a Linked List](./LeetCode/Medium/Delete%20Node%20in%20a%20Linked%20List) - *Medium*
 - [Odd Even Linked List](./LeetCode/Medium/Odd%20Even%20Linked%20List) - *Medium*
